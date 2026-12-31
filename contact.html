@@ -1,77 +1,75 @@
-\<!DOCTYPE html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Me</title>
+    <link rel="stylesheet" href="style.css">
 
-\<html lang="en">
-\<head>
-&#x20;   \<meta charset="UTF-8">
-&#x20;   \<meta name="viewport" content="width=device-width, initial-scale=1.0">
-&#x20;   \<title>Contact Me\</title>
-&#x20;   \<link rel="stylesheet" href="css/style.css">
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="scriptjs" defer></script>
+</head>
+<body>
 
-<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
-<script src="js/script.js" defer></script>
+<header>
+    <nav class="navbar">
+        <h2 class="logo">MyPortfolio</h2>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="education.html">Education</a></li>
+            <li><a href="skills.html">Skills</a></li>
+            <li><a href="projects.html">Projects</a></li>
+            <li><a href="resume.html">Resume</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+</header>
 
-\</head>
-\<body>
+<section class="page-section">
+    <h1>Contact Me</h1>
 
-\<header>
-&#x20;   \<nav class="navbar">
-&#x20;       \<h2 class="logo">MyPortfolio\</h2>
-&#x20;       \<ul>
-&#x20;           \<li>\<a href="index.html">Home\</a>\</li>
-&#x20;           \<li>\<a href="about.html">About\</a>\</li>
-&#x20;           \<li>\<a href="education.html">Education\</a>\</li>
-&#x20;           \<li>\<a href="skills.html">Skills\</a>\</li>
-&#x20;           \<li>\<a href="projects.html">Projects\</a>\</li>
-&#x20;           \<li>\<a href="resume.html">Resume\</a>\</li>
-&#x20;           \<li>\<a href="contact.html">Contact\</a>\</li>
-&#x20;       \</ul>
-&#x20;   \</nav>
-\</header>
+    <div class="card">
+        <h2>Contact Form</h2>
 
-\<section class="page-section">
-&#x20;   \<h1>Contact Me\</h1>
+        <form id="contactForm">
+            <label>Name:</label>
+            <input type="text" id="name" placeholder="Enter your name" required>
 
+            <label>Email:</label>
+            <input type="email" id="email" placeholder="Enter your email" required>
 
-<div class="card">
-    <h2>Contact Form</h2>
+            <label>Message:</label>
+            <textarea id="message" placeholder="Enter your message" required></textarea>
 
-    <form id="contactForm">
-        <label>Name:</label>
-        <input type="text" id="name" placeholder="Enter your name" required>
+            <button type="submit" class="btn">Submit</button>
+        </form>
 
-        <label>Email:</label>
-        <input type="email" id="email" placeholder="Enter your email" required>
+        <p id="formMessage"></p>
 
-        <label>Message:</label>
-        <textarea id="message" placeholder="Enter your message" required></textarea>
+        <hr>
 
-        <button type="submit" class="btn">Submit</button>
-    </form>
+        <p><b>Email:</b>
+        <a href="mailto:rakeshallammanavar@gmail.com">
+        rakeshallammanavar@gmail.com</a></p>
 
-    <p id="formMessage"></p>
+        <p><b>Phone:</b> 7019182874</p>
+        <p><b>Location:</b> Hubli, Karnataka</p>
 
-    <hr>
+        <p><b>GitHub:</b>
+        <a href="https://github.com/" target="_blank">
+        My GitHub Profile</a></p>
 
-    <p><b>Email:</b>
-    <a href="mailto:rakeshallammanavar@gmail.com">
-    rakeshallammanavar@gmail.com</a></p>
+        <p><b>LinkedIn:</b>
+        <a href="https://www.linkedin.com/" target="_blank">
+        My LinkedIn Profile</a></p>
+    </div>
 
-    <p><b>Phone:</b> 7019182874</p>
-    <p><b>Location:</b> Hubli, Karnataka</p>
+</section>
 
-    <p><b>GitHub:</b>
-    <a href="https://github.com/" target="_blank">
-    My GitHub Profile</a></p>
+<footer>
+    <p>© 2026 My Personal Portfolio</p>
+</footer>
 
-    <p><b>LinkedIn:</b>
-    <a href="https://www.linkedin.com/" target="_blank">
-    My LinkedIn Profile</a></p>
-</div>
-
-
-\</section>
-
-\<footer>     \<p>© 2026 My Personal Portfolio\</p> \</footer>
-
-\</body>
-\</html>
+</body>
+</html>
