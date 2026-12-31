@@ -1,0 +1,171 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f7fb;
+    color: #222;
+}
+
+.navbar {
+    background: #14213d;
+    color: white;
+    padding: 20px 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.logo {
+    color: #fca311;
+}
+
+.navbar ul {
+    display: flex;
+    list-style: none;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.navbar a {
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.navbar a:hover {
+    color: #fca311;
+}
+
+.hero {
+    min-height: 80vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 40px 20px;
+}
+
+.hero-content {
+    max-width: 700px;
+}
+
+.welcome {
+    color: #fca311;
+    font-weight: bold;
+    letter-spacing: 2px;
+    margin-bottom: 20px;
+}
+
+.hero h1 {
+    font-size: 42px;
+    margin-bottom: 15px;
+}
+
+.hero h1 span {
+    color: #fca311;
+}
+
+.hero h3 {
+    color: #14213d;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    line-height: 1.8;
+    margin-bottom: 25px;
+}
+
+.btn {
+    display: inline-block;
+    background: #14213d;
+    color: white;
+    padding: 13px 22px;
+    text-decoration: none;
+    border-radius: 6px;
+    margin: 5px;
+}
+
+.btn:hover {
+    background: #fca311;
+    color: #14213d;
+}
+
+.secondary {
+    background: #fca311;
+    color: #14213d;
+}
+
+footer {
+    background: #14213d;
+    color: white;
+    text-align: center;
+    padding: 18px;
+}
+
+@media (max-width: 700px) {
+    .navbar {
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .navbar ul {
+        justify-content: center;
+    }
+
+    .hero h1 {
+        font-size: 32px;
+    }
+}
+.page-section {
+    max-width: 1000px;
+    margin: 50px auto;
+    padding: 30px;
+    min-height: 65vh;
+}
+
+.page-section h1 {
+    color: #14213d;
+    font-size: 36px;
+    margin-bottom: 25px;
+}
+
+.page-section h2 {
+    color: #fca311;
+    margin: 20px 0 10px;
+}
+
+.page-section p {
+    line-height: 1.8;
+    margin-bottom: 10px;
+}
+
+.card {
+    background: white;
+    padding: 25px;
+    margin: 20px 0;
+    border-radius: 10px;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.08);
+    border-left: 5px solid #fca311;
+}
+
+.resume {
+    background: white;
+    padding: 40px;
+    box-shadow: 0 3px 15px rgba(0,0,0,0.1);
+}
+
+@media print {
+    header, footer, .btn {
+        display: none;
+    }
+
+    .resume {
+        box-shadow: none;
+    }
+}
